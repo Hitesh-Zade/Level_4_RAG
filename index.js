@@ -1,7 +1,6 @@
 import express from "express"
 import dotenv from "dotenv"
 dotenv.config()
-import { Document } from "@langchain/core/documents";
 import { GoogleGenerativeAIEmbeddings } from "@langchain/google-genai";
 import { TaskType } from "@google/generative-ai";
 import { ChatGroq } from "@langchain/groq"
