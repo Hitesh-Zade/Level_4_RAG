@@ -20,9 +20,7 @@ app.use(express.json());
 app.get("/", (req, res) => {
   res.send("Express server is running!");
 });
-const model=new ChatGroq({
-     model: "openai/gpt-oss-120b"
-})
+
 
 const embeddings = new GoogleGenerativeAIEmbeddings({
   model: "gemini-embedding-001", // 3072 dimensions by default
